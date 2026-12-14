@@ -1,0 +1,6 @@
+{
+  "name": "NEXORAO AI",
+  "description": "A futuristic, professional AI assistant powered by Gemini for real-time streaming conversations, specialized assistants, and visual generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
