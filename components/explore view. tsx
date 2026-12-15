@@ -1,0 +1,8 @@
+export function ExploreView() {
+  return (
+    <div>
+      <h1>Explore NEXORA AI</h1>
+      <p>Discover new AI experiences.</p>
+    </div>
+  );
+}
